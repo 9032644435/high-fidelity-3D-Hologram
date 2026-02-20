@@ -1,0 +1,7 @@
+{
+  "name": "HoloInteract - 3D Minority Report Interface",
+  "description": "A high-fidelity holographic interface using React Three Fiber and MediaPipe hand tracking for real-time spatial interaction.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
